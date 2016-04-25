@@ -6,7 +6,7 @@ A style descriptor, very simply, is a description of a particular style or group
 
 ###### 1.1 `descriptor type` or `type`
 
-This is an identifier for different types of descriptors, defined as a string. 
+This is an identifier for different types of descriptors, defined as a string. See a [full list](https://github.com/honeyframework/honey/wiki/Style-Description-Specification#list-of-descriptor-types).
 
 ### 2. `style description` or `description`
 
