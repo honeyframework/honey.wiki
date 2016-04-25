@@ -14,4 +14,4 @@ The collective of `descriptors` is referred to as a `style description`.
 
 ### 3. `dipper`
 
-A `dipper` is essentially a Honey plugin, which accepts a `description`, consumes it in some way and then when it's done, return the very same `description`. This allows for `dippers` to be stacked on each other, each one performing a specific action without interfering with the other.
+A `dipper` is essentially a function, which accepts a `description` object, consumes it in some way, outputting the relevant files, and then when it's done return the very same `description`, unchanged. This allows for `dippers` to be stacked on each other, each one performing a specific action without interfering with the other, and being able to worry about it's own use case of the `description`. 
