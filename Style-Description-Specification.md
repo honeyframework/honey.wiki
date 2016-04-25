@@ -1,11 +1,15 @@
 Specs for each of the `style descriptors`. 
 
-## Palette Spec
+## List of descriptor types
+
+- `type: palette` / [Palette](#palette-spec)
+
+## Palette Spec 
 
 ```
 {
   description: {
-    type: "name",
+    type: "palette",
     values: [
       {
         name: "name-of-palette-color",
