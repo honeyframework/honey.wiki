@@ -11,3 +11,7 @@ This is an identifier for different types of descriptors, defined as a string. S
 ### 2. `style description` or `description`
 
 The collective of `descriptors` is referred to as a `style description`. 
+
+### 3. `dipper`
+
+A `dipper` is essentially a Honey plugin, which accepts a `description`, consumes it in some way and then when it's done, return the very same `description`. This allows for `dippers` to be stacked on each other, each one performing a specific action without interfering with the other.
