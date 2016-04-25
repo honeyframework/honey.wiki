@@ -10,7 +10,7 @@ This is an identifier for different types of descriptors, defined as a string. S
 
 ### 2. `style description` or `description`
 
-The collective of `descriptors` is referred to as a `style description`. 
+A collective of `descriptors` is referred to as a `style description`. 
 
 ### 3. `dipper`
 
