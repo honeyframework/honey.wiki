@@ -10,16 +10,16 @@ Specs for each of the `style descriptors`.
 
 ```
 {
-  description: {
-    type: "palette",
-    values: [
+  "description": {
+    "type": "palette",
+    "values": [
       {
-        name: "name-of-palette-color",
-        value: "#XXXXXX"
+        "name": "name-of-palette-color",
+        "value": "#XXXXXX"
       },
       {
-        name: "name-of-another",
-        value: "#XXXXXX"
+        "name": "name-of-another",
+        "value": "#XXXXXX"
       }
     ]
   }
