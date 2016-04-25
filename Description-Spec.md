@@ -4,7 +4,9 @@ Description of the combined and parsed descriptors, ie: the final object represe
 description = {
   [descriptor.type]: {
     groups: [
-      { descriptor values }
+      {
+        id, title, values = []
+      }
     ]
   }
 }
