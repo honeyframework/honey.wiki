@@ -1,5 +1,3 @@
-# Glossary
-
 Glossary of terms used within the Honey framework. 
 
 #### `style descriptor` or `descriptor`
