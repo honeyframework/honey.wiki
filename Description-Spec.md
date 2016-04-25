@@ -2,8 +2,10 @@ Description of the combined and parsed descriptors, ie: the final object represe
 
 ```
 description = {
-  palette: {
-    groups: [{}]
+  [descriptor.type]: {
+    groups: [
+      { descriptor values }
+    ]
   }
 }
 ```
