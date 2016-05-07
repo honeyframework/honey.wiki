@@ -14,7 +14,7 @@ Specs for each of the `style descriptors`.
     "type": "palette",
     "values": [
       {
-        "name": "name-of-palette-color",
+        "name": "name-of-palette-colour",
         "value": "#XXXXXX"
       },
       {
@@ -31,11 +31,11 @@ Specs for each of the `style descriptors`.
 ```
 {
   "description": {
-    "type": "colour-spec",
+    "type": "colour-map",
     "values": [
       {
-        "name": "name-of-color-map",
-        "value": "name-of-palette-color-aliased"
+        "name": "name-of-colour-map",
+        "value": "name-of-palette-colour-aliased"
       }
       ...
     ]
