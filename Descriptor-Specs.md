@@ -3,8 +3,8 @@ Specs for each of the `style descriptors`.
 ## List of descriptor types
 
 - `type: palette` / [Palette](#palette-spec)
-- `type: colour-map` / [Colour Map](#colour-map)
-- `type: typography` / [Typography](#typograph)
+- `type: colour-map` / [Colour Map](#colour-map-spec)
+- `type: typography` / [Typography](#typography-spec)
 
 ## Palette Spec 
 
