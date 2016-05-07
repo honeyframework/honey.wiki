@@ -25,3 +25,20 @@ Specs for each of the `style descriptors`.
   }
 }
 ```
+
+## Colour Map Spec 
+
+```
+{
+  "description": {
+    "type": "colour-spec",
+    "values": [
+      {
+        "name": "name-of-color-map",
+        "value": "name-of-palette-color-aliased"
+      }
+      ...
+    ]
+  }
+}
+```
