@@ -10,19 +10,17 @@ Specs for each of the `style descriptors`.
 
 ```
 {
-  "description": {
-    "type": "palette",
-    "values": [
-      {
-        "name": "name-of-palette-colour",
-        "value": "#XXXXXX"
-      },
-      {
-        "name": "name-of-another",
-        "value": "#XXXXXX"
-      }
-    ]
-  }
+  "type": "palette",
+  "values": [
+    {
+      "name": "name-of-palette-colour",
+      "value": "#XXXXXX"
+    },
+    {
+      "name": "name-of-another",
+      "value": "#XXXXXX"
+     }
+  ]
 }
 ```
 
@@ -30,15 +28,13 @@ Specs for each of the `style descriptors`.
 
 ```
 {
-  "description": {
-    "type": "colour-map",
-    "values": [
-      {
-        "name": "name-of-colour-map",
-        "value": "name-of-palette-colour-aliased"
-      }
-      ...
-    ]
-  }
+  "type": "colour-map",
+  "values": [
+    {
+      "name": "name-of-colour-map",
+      "value": "name-of-palette-colour-aliased"
+    }
+    ...
+  ]
 }
 ```
